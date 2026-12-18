@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#059669">
+  <meta name="description" content="WorkNest: India's premier hyper-local micro-gig marketplace with 100% explainable algorithmic matching, verified escrows, and instant dispatch.">
+  <link rel="icon" type="image/png" href="/brand/logo.png">
+  <link rel="apple-touch-icon" href="/brand/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <title>WorkNest — Hyper-Local Micro-Gigs Across India</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script>
+    (function() {
+      try {
+        var stored = localStorage.getItem('worknest_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = stored ? stored : (prefersDark ? 'dark' : 'light');
+        if (theme === 'dark') {
+          document.documentElement.classList.add('dark');
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="bg-[#F4F7F4] dark:bg-[#050E09] text-[#0D2318] dark:text-[#F0FDF4] antialiased min-h-screen transition-colors">
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>

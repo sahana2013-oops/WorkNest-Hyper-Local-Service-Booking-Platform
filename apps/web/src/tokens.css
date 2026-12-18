@@ -1,0 +1,16 @@
+:root {
+  --color-forest: #193C32;
+  --color-gold: #C98A29;
+  --color-deep: #075570;
+  --color-cream: #F8F8F5;
+  --color-grey: #74817B;
+
+  --shadow-soft: 0 10px 40px rgba(25, 60, 50, 0.08);
+  --shadow-lift: 0 20px 45px rgba(25, 60, 50, 0.14);
+
+  --radius-card: 28px;
+  --radius-pill: 9999px;
+
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-emphasized: cubic-bezier(0.16, 1, 0.3, 1);
+}

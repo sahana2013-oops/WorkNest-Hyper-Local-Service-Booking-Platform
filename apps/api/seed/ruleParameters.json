@@ -1,0 +1,15 @@
+[
+ {"paramId":"P-01","ruleId":"R-03","paramKey":"search_radius_default","value":10,"unit":"km","validFrom":"2026-11-01","validTo":"2026-12-01","note":"Replaced by P-12"},
+ {"paramId":"P-12","ruleId":"R-03","paramKey":"search_radius_default","value":15,"unit":"km","validFrom":"2026-12-01","validTo":null,"note":"Example change"},
+ {"paramId":"P-02","ruleId":"R-03","paramKey":"search_radius_max","value":25,"unit":"km","validFrom":"2026-11-01","validTo":null,"note":"Upper limit"},
+ {"paramId":"P-03","ruleId":"R-04","paramKey":"duration_min","value":2,"unit":"hours","validFrom":"2026-11-01","validTo":null},
+ {"paramId":"P-04","ruleId":"R-04","paramKey":"duration_max","value":6,"unit":"hours","validFrom":"2026-11-01","validTo":null},
+ {"paramId":"P-05","ruleId":"R-12","paramKey":"wage_band","value":30,"unit":"%","validFrom":"2026-11-01","validTo":null,"note":"Soft rule"},
+ {"paramId":"P-06","ruleId":"R-18","paramKey":"location_max_age","value":24,"unit":"hours","validFrom":"2026-11-01","validTo":null,"note":"Soft rule"},
+ {"paramId":"P-07","ruleId":"R-19","paramKey":"low_rating_average","value":3.0,"unit":"stars","validFrom":"2026-11-01","validTo":null,"note":"With P-08"},
+ {"paramId":"P-08","ruleId":"R-19","paramKey":"low_rating_min_count","value":5,"unit":"ratings","validFrom":"2026-11-01","validTo":null},
+ {"paramId":"P-09","ruleId":"R-21","paramKey":"min_results","value":3,"unit":"workers","validFrom":"2026-11-01","validTo":null,"note":"Soft rule"},
+ {"paramId":"P-10","ruleId":"R-22","paramKey":"urgent_start_window","value":24,"unit":"hours","validFrom":"2026-11-01","validTo":null,"note":"Soft rule"},
+ {"paramId":"P-11","ruleId":"Rank","paramKey":"ranking_weights","value":1.0,"unit":"total","validFrom":"2026-11-01","validTo":null,"note":"distance .30, skill .25, availability .15, rating .20, experience .10",
+  "extra":{"weights":{"distance":0.30,"skill":0.25,"availability":0.15,"rating":0.20,"experience":0.10}}}
+]
